@@ -1,24 +1,52 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css"
-    <title>tugas LKPD</title>
+    <title>Tugas LKPD</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="kartu-profil">
+<body>
+
     <header>
         <h1 id="judulUtama">Halaman Awal</h1>
     </header>
+
     <nav>
-        <li><a onclick=ubah()>Menu</a></li>
+        <ul>
+            <li><a onclick="ubah()">Ubah Judul</a></li>
+            <li><a onclick="ubah2()">Simpan</a></li>
+        </ul>
     </nav>
-    <footer>Copyright 2026</footer>
+
+    <main>
+        <section>
+            <article>
+                <div class="kartu-profil">
+                    <h2>Profil Siswa</h2>
+                    <p>Selamat datang di halaman utama.</p>
+                </div>
+
+                <div id="kotak-pesan">
+                    <p id="pesanStatus">Sedang Memuat...</p>
+                </div>
+            </article>
+        </section>
+    </main>
+    <footer>
+        Copyright 2026
+    </footer>
 
     <script>
         function ubah() {
             document.getElementById("judulUtama").textContent = "Selamat Datang Siswa";
         }
+
+        function ubah2() {
+            document.getElementById("pesanStatus").textContent = "Data Berhasil Disimpan";
+        }
     </script>
+
 </body>
 </html>

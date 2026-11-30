@@ -1,6 +1,14 @@
-.kartu-profil{
+
+.kartu-profil {
     width: 300px;
     background-color: lightgray;
     padding: 20px;
-    border: 2px solid blue;
+    border: solid 2px blue;
+}
+
+#kotak-pesan {
+    height: 150px;
+    background-color: lightyellow;
+    margin: 15px;
+    border: solid 1px red;
 }
